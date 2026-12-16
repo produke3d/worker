@@ -1,0 +1,1570 @@
+[
+	{
+		"md5": "cec460f40f909f73c73f20085927c1d9",
+		"recordedAt": 1794059348000,
+		"durationSeconds": 14,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "IOD2",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"DRAL",
+			"LARD"
+		],
+		"scores": [
+			0,
+			3
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.07 10h49m08s IOD2 DM [DRAL(0) vs LARD(3)].dmo",
+		"size": 1427,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/cec460f40f909f73c73f20085927c1d9/proDuke(v0.4)%202026.11.07%2010h49m08s%20IOD2%20DM%20%5BDRAL(0)%20vs%20LARD(3)%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794059375691,
+		"requires": [
+			{
+				"guid": "5b490694a27e47d78979513155e080d5",
+				"title": "IOD2",
+				"type": "map"
+			}
+		]
+	},
+	{
+		"md5": "a6a8a242ec4a34fa8fa14e18eb47518d",
+		"recordedAt": 1794114347000,
+		"durationSeconds": 583,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "IOD2",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"BO SINN",
+			"P4FT"
+		],
+		"scores": [
+			11,
+			20
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.08 08h05m47s IOD2 DM [BO SINN(11) vs P4FT(20)].dmo",
+		"size": 137443,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/a6a8a242ec4a34fa8fa14e18eb47518d/proDuke(v0.4)%202026.11.08%2008h05m47s%20IOD2%20DM%20%5BBO%20SINN(11)%20vs%20P4FT(20)%5D.dmo",
+		"uploader": "Syphilitic_Vaginas",
+		"createdAt": 1794114948021,
+		"requires": [
+			{
+				"guid": "5b490694a27e47d78979513155e080d5",
+				"title": "IOD2",
+				"type": "map"
+			}
+		]
+	},
+	{
+		"md5": "8ff7222654342d3669dc612afe363be8",
+		"recordedAt": 1794114931000,
+		"durationSeconds": 7,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "Hollywood Holocaust",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"BO SINN",
+			"P4FT"
+		],
+		"scores": [
+			0,
+			0
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.08 08h15m31s E1L1 DM [BO SINN(0) vs P4FT(0)].dmo",
+		"size": 1705,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/8ff7222654342d3669dc612afe363be8/proDuke(v0.4)%202026.11.08%2008h15m31s%20E1L1%20DM%20%5BBO%20SINN(0)%20vs%20P4FT(0)%5D.dmo",
+		"uploader": "Syphilitic_Vaginas",
+		"createdAt": 1794114948912,
+		"requires": [
+			{
+				"guid": "5b490694a27e47d78979513155e080d5",
+				"title": "IOD2",
+				"type": "map"
+			}
+		]
+	},
+	{
+		"md5": "663c2a46b8fc1057160c43ffdcfc0383",
+		"recordedAt": 1794115018000,
+		"durationSeconds": 666,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "Hollywood Holocaust",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"P4FT",
+			"BO SINN"
+		],
+		"scores": [
+			10,
+			0
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.08 08h16m58s E1L1 DM [P4FT(10) vs BO SINN(0)].dmo",
+		"size": 182351,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/663c2a46b8fc1057160c43ffdcfc0383/proDuke(v0.4)%202026.11.08%2008h16m58s%20E1L1%20DM%20%5BP4FT(10)%20vs%20BO%20SINN(0)%5D.dmo",
+		"uploader": "Syphilitic_Vaginas",
+		"createdAt": 1794115693751,
+		"requires": []
+	},
+	{
+		"md5": "44c8f74578d0698a7be111dab784ccc1",
+		"recordedAt": 1794252699000,
+		"durationSeconds": 128,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "GTS-2",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"LITTLETIJN",
+			"RIKI-OH"
+		],
+		"scores": [
+			0,
+			1
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.09 22h31m39s GTS-2 DM [LITTLETIJN(0) vs RIKI-OH(1)].dmo",
+		"size": 14132,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/44c8f74578d0698a7be111dab784ccc1/proDuke(v0.4)%202026.11.09%2022h31m39s%20GTS-2%20DM%20%5BLITTLETIJN(0)%20vs%20RIKI-OH(1)%5D.dmo",
+		"uploader": "Syphilitic_Vaginas",
+		"createdAt": 1794252838942,
+		"requires": []
+	},
+	{
+		"md5": "031f38b36146e5c393596ce18da61349",
+		"recordedAt": 1794253103000,
+		"durationSeconds": 11,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "SSL2",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"RIKI-OH",
+			"LITTLETIJN"
+		],
+		"scores": [
+			0,
+			0
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.09 22h38m23s SSL2 DM [RIKI-OH(0) vs LITTLETIJN(0)].dmo",
+		"size": 715,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/031f38b36146e5c393596ce18da61349/proDuke(v0.4)%202026.11.09%2022h38m23s%20SSL2%20DM%20%5BRIKI-OH(0)%20vs%20LITTLETIJN(0)%5D.dmo",
+		"uploader": "Syphilitic_Vaginas",
+		"createdAt": 1794253125296,
+		"requires": []
+	},
+	{
+		"md5": "9d8372e89c6b2d8a6c8442ac234c12fd",
+		"recordedAt": 1794253142000,
+		"durationSeconds": 688,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "SSL2",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"LITTLETIJN",
+			"RIKI-OH"
+		],
+		"scores": [
+			16,
+			20
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.09 22h39m02s SSL2 DM [LITTLETIJN(16) vs RIKI-OH(20)].dmo",
+		"size": 120490,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/9d8372e89c6b2d8a6c8442ac234c12fd/proDuke(v0.4)%202026.11.09%2022h39m02s%20SSL2%20DM%20%5BLITTLETIJN(16)%20vs%20RIKI-OH(20)%5D.dmo",
+		"uploader": "Syphilitic_Vaginas",
+		"createdAt": 1794253844600,
+		"requires": []
+	},
+	{
+		"md5": "2fdb79e31ac6f438a9b1680365ca2c59",
+		"recordedAt": 1794253852000,
+		"durationSeconds": 627,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "IOD2",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"RIKI-OH",
+			"LITTLETIJN"
+		],
+		"scores": [
+			20,
+			14
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.09 22h50m52s IOD2 DM [RIKI-OH(20) vs LITTLETIJN(14)].dmo",
+		"size": 132094,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/2fdb79e31ac6f438a9b1680365ca2c59/proDuke(v0.4)%202026.11.09%2022h50m52s%20IOD2%20DM%20%5BRIKI-OH(20)%20vs%20LITTLETIJN(14)%5D.dmo",
+		"uploader": "Syphilitic_Vaginas",
+		"createdAt": 1794254493182,
+		"requires": []
+	},
+	{
+		"md5": "4263d6da7a9663b8fda618177acf433b",
+		"recordedAt": 1794254584000,
+		"durationSeconds": 417,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "KARNAGE3",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"RIKI-OH",
+			"LITTLETIJN"
+		],
+		"scores": [
+			20,
+			5
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.09 23h03m04s KARNAGE3 DM [RIKI-OH(20) vs LITTLETIJN(5)].dmo",
+		"size": 99433,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/4263d6da7a9663b8fda618177acf433b/proDuke(v0.4)%202026.11.09%2023h03m04s%20KARNAGE3%20DM%20%5BRIKI-OH(20)%20vs%20LITTLETIJN(5)%5D.dmo",
+		"uploader": "Syphilitic_Vaginas",
+		"createdAt": 1794255014126,
+		"requires": []
+	},
+	{
+		"md5": "4c9cade48d9614dedf0a35872f306999",
+		"recordedAt": 1794270093000,
+		"durationSeconds": 432,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "TDMCTF_MANSION",
+		"mode": "Team Dukematch (TDM)",
+		"players": [
+			"LARD",
+			"LEISEN",
+			"CANOG",
+			"PADER 3.1",
+			"REU"
+		],
+		"scores": [
+			2,
+			0,
+			2,
+			8,
+			12
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.09 21h21m33s TDMCTF_MANSION TDM [BLUE{LARD(2)LEISEN(0)CANOG(2)} vs RED{PADER 3.1(8)REU(12)}].dmo",
+		"size": 274222,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/4c9cade48d9614dedf0a35872f306999/proDuke(v0.4)%202026.11.09%2021h21m33s%20TDMCTF_MANSION%20TDM%20%5BBLUE%7BLARD(2)LEISEN(0)CANOG(2)%7D%20vs%20RED%7BPADER%203.1(8)REU(12)%7D%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794271677404,
+		"requires": []
+	},
+	{
+		"md5": "d385815ccb5923377965400090b54447",
+		"recordedAt": 1794270526000,
+		"durationSeconds": 406,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "TDMCTF_MANSION",
+		"mode": "Team Dukematch (TDM)",
+		"players": [
+			"LARD",
+			"LEISEN",
+			"CANOG",
+			"PADER 3.1",
+			"REU"
+		],
+		"scores": [
+			2,
+			2,
+			0,
+			6,
+			14
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.09 21h28m46s TDMCTF_MANSION TDM [BLUE{LARD(2)LEISEN(2)CANOG(0)} vs RED{PADER 3.1(6)REU(14)}].dmo",
+		"size": 254879,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/d385815ccb5923377965400090b54447/proDuke(v0.4)%202026.11.09%2021h28m46s%20TDMCTF_MANSION%20TDM%20%5BBLUE%7BLARD(2)LEISEN(2)CANOG(0)%7D%20vs%20RED%7BPADER%203.1(6)REU(14)%7D%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794271678649,
+		"requires": []
+	},
+	{
+		"md5": "cbecfc70254ac7d461b5461bc1c648a2",
+		"recordedAt": 1794270935000,
+		"durationSeconds": 732,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "TDMCTF_MANSION",
+		"mode": "Team Dukematch (TDM)",
+		"players": [
+			"REU",
+			"LEISEN",
+			"CANOG",
+			"PADER 3.1",
+			"LARD"
+		],
+		"scores": [
+			9,
+			0,
+			8,
+			12,
+			8
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.09 21h35m35s TDMCTF_MANSION TDM [BLUE{REU(9)LEISEN(0)CANOG(8)} vs RED{PADER 3.1(12)LARD(8)}].dmo",
+		"size": 465515,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/cbecfc70254ac7d461b5461bc1c648a2/proDuke(v0.4)%202026.11.09%2021h35m35s%20TDMCTF_MANSION%20TDM%20%5BBLUE%7BREU(9)LEISEN(0)CANOG(8)%7D%20vs%20RED%7BPADER%203.1(12)LARD(8)%7D%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794271679968,
+		"requires": []
+	},
+	{
+		"md5": "818eb491cd685e269a85bbd48eaea22f",
+		"recordedAt": 1794271873000,
+		"durationSeconds": 50,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "MANSION-FIXED",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"LEISEN",
+			"REU",
+			"CANOG",
+			"ZECHIBATA",
+			"PADER 3.1"
+		],
+		"scores": [
+			0,
+			0,
+			0,
+			0,
+			1
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.09 21h51m13s MANSION-FIXED DM [LEISEN(0) vs REU(0) vs CANOG(0) vs ZECHIBATA(0) vs PADER 3.1(1)].dmo",
+		"size": 14764,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/818eb491cd685e269a85bbd48eaea22f/proDuke(v0.4)%202026.11.09%2021h51m13s%20MANSION-FIXED%20DM%20%5BLEISEN(0)%20vs%20REU(0)%20vs%20CANOG(0)%20vs%20ZECHIBATA(0)%20vs%20PADER%203.1(1)%5D.dmo",
+		"uploader": "Reu",
+		"createdAt": 1794271933157,
+		"requires": []
+	},
+	{
+		"md5": "79444a9ac8cc52fae627861643edc670",
+		"recordedAt": 1794272025000,
+		"durationSeconds": 451,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "MANSION-FIXED",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"REU",
+			"CANOG",
+			"LEISEN",
+			"PADER 3.1"
+		],
+		"scores": [
+			20,
+			19,
+			2,
+			16
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.09 21h53m45s MANSION-FIXED DM [REU(20) vs CANOG(19) vs LEISEN(2) vs PADER 3.1(16)].dmo",
+		"size": 242930,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/79444a9ac8cc52fae627861643edc670/proDuke(v0.4)%202026.11.09%2021h53m45s%20MANSION-FIXED%20DM%20%5BREU(20)%20vs%20CANOG(19)%20vs%20LEISEN(2)%20vs%20PADER%203.1(16)%5D.dmo",
+		"uploader": "Reu",
+		"createdAt": 1794272698448,
+		"requires": []
+	},
+	{
+		"md5": "869977d18285012be2c70ab0ea5d7174",
+		"recordedAt": 1794272477000,
+		"durationSeconds": 179,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "MANSION-FIXED",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"REU",
+			"CANOG",
+			"LEISEN",
+			"PADER 3.1"
+		],
+		"scores": [
+			12,
+			3,
+			3,
+			2
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.09 22h01m17s MANSION-FIXED DM [REU(12) vs CANOG(3) vs LEISEN(3) vs PADER 3.1(2)].dmo",
+		"size": 94715,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/869977d18285012be2c70ab0ea5d7174/proDuke(v0.4)%202026.11.09%2022h01m17s%20MANSION-FIXED%20DM%20%5BREU(12)%20vs%20CANOG(3)%20vs%20LEISEN(3)%20vs%20PADER%203.1(2)%5D.dmo",
+		"uploader": "Reu",
+		"createdAt": 1794272699539,
+		"requires": []
+	},
+	{
+		"md5": "2b0a51206ee7bc25df087e4c70e0bb51",
+		"recordedAt": 1794272864000,
+		"durationSeconds": 331,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "MANSION-FIXED",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"ZECHIBATA",
+			"PADER 3.1",
+			"CANOG",
+			"REU"
+		],
+		"scores": [
+			3,
+			5,
+			5,
+			20
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.09 22h07m44s MANSION-FIXED DM [ZECHIBATA(3) vs PADER 3.1(5) vs CANOG(5) vs REU(20)].dmo",
+		"size": 149550,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/2b0a51206ee7bc25df087e4c70e0bb51/proDuke(v0.4)%202026.11.09%2022h07m44s%20MANSION-FIXED%20DM%20%5BZECHIBATA(3)%20vs%20PADER%203.1(5)%20vs%20CANOG(5)%20vs%20REU(20)%5D.dmo",
+		"uploader": "Reu",
+		"createdAt": 1794273207574,
+		"requires": []
+	},
+	{
+		"md5": "00b9df445ee443f445637125566adbd9",
+		"recordedAt": 1794273195000,
+		"durationSeconds": 7,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "MANSION-FIXED",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"ZECHIBATA",
+			"CANOG",
+			"REU"
+		],
+		"scores": [
+			0,
+			0,
+			0
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.09 22h13m15s MANSION-FIXED DM [ZECHIBATA(0) vs CANOG(0) vs REU(0)].dmo",
+		"size": 1717,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/00b9df445ee443f445637125566adbd9/proDuke(v0.4)%202026.11.09%2022h13m15s%20MANSION-FIXED%20DM%20%5BZECHIBATA(0)%20vs%20CANOG(0)%20vs%20REU(0)%5D.dmo",
+		"uploader": "Reu",
+		"createdAt": 1794273208657,
+		"requires": []
+	},
+	{
+		"md5": "111d203d1723196a6e8d050bf5e33306",
+		"recordedAt": 1794273304000,
+		"durationSeconds": 64,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "1OSIRIS32",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"CANOG",
+			"REU",
+			"ZECHIBATA",
+			"LARD"
+		],
+		"scores": [
+			2,
+			4,
+			0,
+			4
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.09 22h15m04s 1OSIRIS32 DM [CANOG(2) vs REU(4) vs ZECHIBATA(0) vs LARD(4)].dmo",
+		"size": 33474,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/111d203d1723196a6e8d050bf5e33306/proDuke(v0.4)%202026.11.09%2022h15m04s%201OSIRIS32%20DM%20%5BCANOG(2)%20vs%20REU(4)%20vs%20ZECHIBATA(0)%20vs%20LARD(4)%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794273392454,
+		"requires": []
+	},
+	{
+		"md5": "49d203120d113f2206a72a6ab3d7953b",
+		"recordedAt": 1794273422000,
+		"durationSeconds": 207,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "1OSIRIS32",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"REU",
+			"CANOG",
+			"ZECHIBATA",
+			"LARD"
+		],
+		"scores": [
+			20,
+			11,
+			6,
+			19
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.09 22h17m02s 1OSIRIS32 DM [REU(20) vs CANOG(11) vs ZECHIBATA(6) vs LARD(19)].dmo",
+		"size": 108372,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/49d203120d113f2206a72a6ab3d7953b/proDuke(v0.4)%202026.11.09%2022h17m02s%201OSIRIS32%20DM%20%5BREU(20)%20vs%20CANOG(11)%20vs%20ZECHIBATA(6)%20vs%20LARD(19)%5D.dmo",
+		"uploader": "Reu",
+		"createdAt": 1794274874080,
+		"requires": []
+	},
+	{
+		"md5": "62688f5d91eed9763c69aaddf7881667",
+		"recordedAt": 1794273631000,
+		"durationSeconds": 245,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "1OSIRIS32",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"REU",
+			"CANOG",
+			"ZECHIBATA",
+			"LARD"
+		],
+		"scores": [
+			20,
+			10,
+			7,
+			16
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.09 22h20m31s 1OSIRIS32 DM [REU(20) vs CANOG(10) vs ZECHIBATA(7) vs LARD(16)].dmo",
+		"size": 127756,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/62688f5d91eed9763c69aaddf7881667/proDuke(v0.4)%202026.11.09%2022h20m31s%201OSIRIS32%20DM%20%5BREU(20)%20vs%20CANOG(10)%20vs%20ZECHIBATA(7)%20vs%20LARD(16)%5D.dmo",
+		"uploader": "Reu",
+		"createdAt": 1794274875330,
+		"requires": []
+	},
+	{
+		"md5": "7b6a078ff049821243e23569dbd3842b",
+		"recordedAt": 1794273877000,
+		"durationSeconds": 251,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "1OSIRIS32",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"REU",
+			"CANOG",
+			"ZECHIBATA",
+			"LARD"
+		],
+		"scores": [
+			20,
+			15,
+			12,
+			5
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.09 22h24m37s 1OSIRIS32 DM [REU(20) vs CANOG(15) vs ZECHIBATA(12) vs LARD(5)].dmo",
+		"size": 127316,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/7b6a078ff049821243e23569dbd3842b/proDuke(v0.4)%202026.11.09%2022h24m37s%201OSIRIS32%20DM%20%5BREU(20)%20vs%20CANOG(15)%20vs%20ZECHIBATA(12)%20vs%20LARD(5)%5D.dmo",
+		"uploader": "Reu",
+		"createdAt": 1794274876370,
+		"requires": []
+	},
+	{
+		"md5": "d8cbeebce178c5775ed9507019023979",
+		"recordedAt": 1794274130000,
+		"durationSeconds": 739,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "Red Light District",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"REU",
+			"CANOG",
+			"ZECHIBATA",
+			"LARD"
+		],
+		"scores": [
+			14,
+			17,
+			9,
+			20
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.09 22h28m50s E1L2 DM [REU(14) vs CANOG(17) vs ZECHIBATA(9) vs LARD(20)].dmo",
+		"size": 377424,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/d8cbeebce178c5775ed9507019023979/proDuke(v0.4)%202026.11.09%2022h28m50s%20E1L2%20DM%20%5BREU(14)%20vs%20CANOG(17)%20vs%20ZECHIBATA(9)%20vs%20LARD(20)%5D.dmo",
+		"uploader": "Reu",
+		"createdAt": 1794274877698,
+		"requires": []
+	},
+	{
+		"md5": "b90488f06cdf32bc6b09351081bc2eab",
+		"recordedAt": 1784766618000,
+		"durationSeconds": 1357,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "Hollywood Holocaust",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"PADER",
+			"LARD",
+			"REU"
+		],
+		"scores": [
+			15,
+			7,
+			20
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.07.22 21h30m18s E1L1 DM [PADER(15) vs LARD(7) vs REU(20)].dmo",
+		"size": 481735,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/b90488f06cdf32bc6b09351081bc2eab/proDuke(v0.4)%202026.07.22%2021h30m18s%20E1L1%20DM%20%5BPADER(15)%20vs%20LARD(7)%20vs%20REU(20)%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794335170140,
+		"requires": []
+	},
+	{
+		"md5": "305be9f1b72464077990ad447cbcec3b",
+		"recordedAt": 1786586453000,
+		"durationSeconds": 636,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "HFIOD2",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"RIKI-OH",
+			"LARD"
+		],
+		"scores": [
+			10,
+			7
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.08.12 23h00m53s HFIOD2 DM [RIKI-OH(10) vs LARD(7)].dmo",
+		"size": 164370,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/305be9f1b72464077990ad447cbcec3b/proDuke(v0.4)%202026.08.12%2023h00m53s%20HFIOD2%20DM%20%5BRIKI-OH(10)%20vs%20LARD(7)%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794335253640,
+		"requires": []
+	},
+	{
+		"md5": "6dc1ac5ac8a8867a231d2c60d8cb19b9",
+		"recordedAt": 1794355881000,
+		"durationSeconds": 481,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "IOD2",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"URMOM6969",
+			"RIKI-OH"
+		],
+		"scores": [
+			5,
+			20
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.11 03h11m21s IOD2 DM [URMOM6969(5) vs RIKI-OH(20)].dmo",
+		"size": 97766,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/6dc1ac5ac8a8867a231d2c60d8cb19b9/proDuke(v0.4)%202026.11.11%2003h11m21s%20IOD2%20DM%20%5BURMOM6969(5)%20vs%20RIKI-OH(20)%5D.dmo",
+		"uploader": "Syphilitic_Vaginas",
+		"createdAt": 1794356377879,
+		"requires": []
+	},
+	{
+		"md5": "86a68bdb993b71d10cdf5aa976d60f9d",
+		"recordedAt": 1794441616000,
+		"durationSeconds": 191,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "HFIOD2",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"REU",
+			"ZECHIBATA",
+			"LARD"
+		],
+		"scores": [
+			10,
+			5,
+			7
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.11 21h00m16s HFIOD2 DM [REU(10) vs ZECHIBATA(5) vs LARD(7)].dmo",
+		"size": 75063,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/86a68bdb993b71d10cdf5aa976d60f9d/proDuke(v0.4)%202026.11.11%2021h00m16s%20HFIOD2%20DM%20%5BREU(10)%20vs%20ZECHIBATA(5)%20vs%20LARD(7)%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794441827421,
+		"requires": []
+	},
+	{
+		"md5": "8581fcfe5de6ca92f069ae0a6a66d040",
+		"recordedAt": 1785650044000,
+		"durationSeconds": 657,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "IOD2",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"RIKI-OH",
+			"LARD"
+		],
+		"scores": [
+			20,
+			13
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.08.02 08h54m04s IOD2 DM [RIKI-OH(20) vs LARD(13)].dmo",
+		"size": 184225,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/8581fcfe5de6ca92f069ae0a6a66d040/proDuke(v0.4)%202026.08.02%2008h54m04s%20IOD2%20DM%20%5BRIKI-OH(20)%20vs%20LARD(13)%5D.dmo",
+		"uploader": "Syphilitic_Vaginas",
+		"createdAt": 1794572872394,
+		"requires": []
+	},
+	{
+		"md5": "1384ca54828865a2ebdf1235d3acd11f",
+		"recordedAt": 1785650702000,
+		"durationSeconds": 600,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "IOD2",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"RIKI-OH",
+			"LARD"
+		],
+		"scores": [
+			20,
+			16
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.08.02 09h05m02s IOD2 DM [RIKI-OH(20) vs LARD(16)].dmo",
+		"size": 168934,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/1384ca54828865a2ebdf1235d3acd11f/proDuke(v0.4)%202026.08.02%2009h05m02s%20IOD2%20DM%20%5BRIKI-OH(20)%20vs%20LARD(16)%5D.dmo",
+		"uploader": "Syphilitic_Vaginas",
+		"createdAt": 1794572915650,
+		"requires": []
+	},
+	{
+		"md5": "26a5f15bf459bfb9b4cc8aa65baeabee",
+		"recordedAt": 1781838945000,
+		"durationSeconds": null,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "iod2",
+		"mode": null,
+		"players": [
+			"RIKI-OH",
+			"dennis fong"
+		],
+		"scores": [
+			16,
+			14
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.3.1) 2026.06.19 06h15m45s iod2 DM [RIKI-OH(16) vs dennis fong(14)].dmo",
+		"size": 134238,
+		"format": "Unrecognized format",
+		"formatId": "unrecognized",
+		"formatVersion": null,
+		"formatRecognized": false,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/26a5f15bf459bfb9b4cc8aa65baeabee/proDuke(v0.3.1)%202026.06.19%2006h15m45s%20iod2%20DM%20%5BRIKI-OH(16)%20vs%20dennis%20fong(14)%5D.dmo",
+		"uploader": "Syphilitic_Vaginas",
+		"createdAt": 1794573040235,
+		"requires": []
+	},
+	{
+		"md5": "5647d1bdf8b8369d0d4e9c1cfc203d64",
+		"recordedAt": 1794752130000,
+		"durationSeconds": 339,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "IOD2",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"GAMEGUY",
+			"RIKI-OH"
+		],
+		"scores": [
+			5,
+			14
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.15 14h15m30s IOD2 DM [GAMEGUY(5) vs RIKI-OH(14)].dmo",
+		"size": 78960,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/5647d1bdf8b8369d0d4e9c1cfc203d64/proDuke(v0.4)%202026.11.15%2014h15m30s%20IOD2%20DM%20%5BGAMEGUY(5)%20vs%20RIKI-OH(14)%5D.dmo",
+		"uploader": "GAMEGUY",
+		"createdAt": 1794752904542,
+		"requires": []
+	},
+	{
+		"md5": "e288aa018c233bc9c173d85956a44d0e",
+		"recordedAt": 1794752470000,
+		"durationSeconds": 414,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "IOD2",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"GAMEGUY",
+			"RIKI-OH"
+		],
+		"scores": [
+			8,
+			12
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.15 14h21m10s IOD2 DM [GAMEGUY(8) vs RIKI-OH(12)].dmo",
+		"size": 86940,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/e288aa018c233bc9c173d85956a44d0e/proDuke(v0.4)%202026.11.15%2014h21m10s%20IOD2%20DM%20%5BGAMEGUY(8)%20vs%20RIKI-OH(12)%5D.dmo",
+		"uploader": "GAMEGUY",
+		"createdAt": 1794752905506,
+		"requires": []
+	},
+	{
+		"md5": "19c1b86e041cad3fc4cb02c9b687affe",
+		"recordedAt": 1794758283000,
+		"durationSeconds": 43,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "HFIOD2",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"RIKI-OH",
+			"LARD"
+		],
+		"scores": [
+			1,
+			0
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.15 12h58m03s HFIOD2 DM [RIKI-OH(1) vs LARD(0)].dmo",
+		"size": 4743,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/19c1b86e041cad3fc4cb02c9b687affe/proDuke(v0.4)%202026.11.15%2012h58m03s%20HFIOD2%20DM%20%5BRIKI-OH(1)%20vs%20LARD(0)%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794758354037,
+		"requires": []
+	},
+	{
+		"md5": "b2ff02f8cab2d27b2437723cab5cc645",
+		"recordedAt": 1794758862000,
+		"durationSeconds": 31,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "HFIOD2",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"RIKI-OH",
+			"LARD",
+			"GERA"
+		],
+		"scores": [
+			1,
+			0,
+			0
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.15 13h07m42s HFIOD2 DM [RIKI-OH(1) vs LARD(0) vs GERA(0)].dmo",
+		"size": 4782,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/b2ff02f8cab2d27b2437723cab5cc645/proDuke(v0.4)%202026.11.15%2013h07m42s%20HFIOD2%20DM%20%5BRIKI-OH(1)%20vs%20LARD(0)%20vs%20GERA(0)%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794758912399,
+		"requires": []
+	},
+	{
+		"md5": "b859ba0cf60828d68ec75989f369ae37",
+		"recordedAt": 1794759095000,
+		"durationSeconds": 25,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "Hollywood Holocaust",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"RIKI-OH",
+			"GERA"
+		],
+		"scores": [
+			0,
+			0
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.15 19h11m35s E1L1 DM [RIKI-OH(0) vs GERA(0)].dmo",
+		"size": 1494,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/b859ba0cf60828d68ec75989f369ae37/proDuke(v0.4)%202026.11.15%2019h11m35s%20E1L1%20DM%20%5BRIKI-OH(0)%20vs%20GERA(0)%5D.dmo",
+		"uploader": "Syphilitic_Vaginas",
+		"createdAt": 1794759163359,
+		"requires": []
+	},
+	{
+		"md5": "53e1c8ebcaf21d5e780916083cab9d06",
+		"recordedAt": 1794952782000,
+		"durationSeconds": 434,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "1OSIRIS32",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"ZECHIBATA",
+			"REU"
+		],
+		"scores": [
+			3,
+			20
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.17 18h59m42s 1OSIRIS32 DM [ZECHIBATA(3) vs REU(20)].dmo",
+		"size": 99950,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/53e1c8ebcaf21d5e780916083cab9d06/proDuke(v0.4)%202026.11.17%2018h59m42s%201OSIRIS32%20DM%20%5BZECHIBATA(3)%20vs%20REU(20)%5D.dmo",
+		"uploader": "Reu",
+		"createdAt": 1794953557560,
+		"requires": []
+	},
+	{
+		"md5": "fe3d0b40b32775aa759208b8bac9e166",
+		"recordedAt": 1794958419000,
+		"durationSeconds": 97,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "DMHOUSE",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"LARD",
+			"ZECHIBATA",
+			"REU"
+		],
+		"scores": [
+			0,
+			-2,
+			0
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.17 20h33m39s DMHOUSE DM [LARD(0) vs ZECHIBATA(-2) vs REU(0)].dmo",
+		"size": 27175,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/fe3d0b40b32775aa759208b8bac9e166/proDuke(v0.4)%202026.11.17%2020h33m39s%20DMHOUSE%20DM%20%5BLARD(0)%20vs%20ZECHIBATA(-2)%20vs%20REU(0)%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794958526097,
+		"requires": []
+	},
+	{
+		"md5": "26e36c1bf0ce27aa7924c5e56622d21b",
+		"recordedAt": 1794958552000,
+		"durationSeconds": 145,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "DM-HOUSE",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"ZECHIBATA",
+			"REU",
+			"LARD"
+		],
+		"scores": [
+			0,
+			-2,
+			1
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.17 20h35m52s DM-HOUSE DM [ZECHIBATA(0) vs REU(-2) vs LARD(1)].dmo",
+		"size": 39474,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/26e36c1bf0ce27aa7924c5e56622d21b/proDuke(v0.4)%202026.11.17%2020h35m52s%20DM-HOUSE%20DM%20%5BZECHIBATA(0)%20vs%20REU(-2)%20vs%20LARD(1)%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794958705271,
+		"requires": []
+	},
+	{
+		"md5": "cc227f088240ffb8e0fa5c191d55eafa",
+		"recordedAt": 1794958719000,
+		"durationSeconds": 582,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "Area 51",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"LARD",
+			"REU",
+			"ZECHIBATA"
+		],
+		"scores": [
+			5,
+			5,
+			1
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.17 20h38m39s E4L11 DM [LARD(5) vs REU(5) vs ZECHIBATA(1)].dmo",
+		"size": 156754,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/cc227f088240ffb8e0fa5c191d55eafa/proDuke(v0.4)%202026.11.17%2020h38m39s%20E4L11%20DM%20%5BLARD(5)%20vs%20REU(5)%20vs%20ZECHIBATA(1)%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794959310775,
+		"requires": []
+	},
+	{
+		"md5": "8c0268836b500db195341ce277c17682",
+		"recordedAt": 1794959479000,
+		"durationSeconds": 775,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "Hollywood Holocaust",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"LEISEN",
+			"ZECHIBATA",
+			"LARD"
+		],
+		"scores": [
+			7,
+			1,
+			20
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.17 20h51m19s E1L1 DM [LEISEN(7) vs ZECHIBATA(1) vs LARD(20)].dmo",
+		"size": 257248,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/8c0268836b500db195341ce277c17682/proDuke(v0.4)%202026.11.17%2020h51m19s%20E1L1%20DM%20%5BLEISEN(7)%20vs%20ZECHIBATA(1)%20vs%20LARD(20)%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794960304688,
+		"requires": []
+	},
+	{
+		"md5": "cc371a37dae281fdcee6524e28928255",
+		"recordedAt": 1794960255000,
+		"durationSeconds": 5,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "HFID2",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"LEISEN",
+			"ZECHIBATA",
+			"LARD"
+		],
+		"scores": [
+			0,
+			0,
+			0
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.17 21h04m15s HFID2 DM [LEISEN(0) vs ZECHIBATA(0) vs LARD(0)].dmo",
+		"size": 1116,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/cc371a37dae281fdcee6524e28928255/proDuke(v0.4)%202026.11.17%2021h04m15s%20HFID2%20DM%20%5BLEISEN(0)%20vs%20ZECHIBATA(0)%20vs%20LARD(0)%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794960305841,
+		"requires": []
+	},
+	{
+		"md5": "d700b3ece52808f7d3016c73668f23c9",
+		"recordedAt": 1794960262000,
+		"durationSeconds": 31,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "HFIOD2",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"LEISEN",
+			"ZECHIBATA",
+			"LARD"
+		],
+		"scores": [
+			0,
+			0,
+			2
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.17 21h04m22s HFIOD2 DM [LEISEN(0) vs ZECHIBATA(0) vs LARD(2)].dmo",
+		"size": 9799,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/d700b3ece52808f7d3016c73668f23c9/proDuke(v0.4)%202026.11.17%2021h04m22s%20HFIOD2%20DM%20%5BLEISEN(0)%20vs%20ZECHIBATA(0)%20vs%20LARD(2)%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794960306897,
+		"requires": []
+	},
+	{
+		"md5": "745457add2ca2a3a2cce3053704e2e7a",
+		"recordedAt": 1794960427000,
+		"durationSeconds": 445,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "Duke-Burger",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"REU",
+			"LEISEN",
+			"LARD",
+			"ZECHIBATA"
+		],
+		"scores": [
+			20,
+			-1,
+			7,
+			-4
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.17 21h07m07s E4L2 DM [REU(20) vs LEISEN(-1) vs LARD(7) vs ZECHIBATA(-4)].dmo",
+		"size": 182382,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/745457add2ca2a3a2cce3053704e2e7a/proDuke(v0.4)%202026.11.17%2021h07m07s%20E4L2%20DM%20%5BREU(20)%20vs%20LEISEN(-1)%20vs%20LARD(7)%20vs%20ZECHIBATA(-4)%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794962204788,
+		"requires": []
+	},
+	{
+		"md5": "560e2c4dd6633069d32b828a63b2f851",
+		"recordedAt": 1794960873000,
+		"durationSeconds": 766,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "Pigsty",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"REU",
+			"LEISEN",
+			"LARD",
+			"ZECHIBATA"
+		],
+		"scores": [
+			20,
+			6,
+			10,
+			5
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.17 21h14m33s E4L5 DM [REU(20) vs LEISEN(6) vs LARD(10) vs ZECHIBATA(5)].dmo",
+		"size": 322743,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/560e2c4dd6633069d32b828a63b2f851/proDuke(v0.4)%202026.11.17%2021h14m33s%20E4L5%20DM%20%5BREU(20)%20vs%20LEISEN(6)%20vs%20LARD(10)%20vs%20ZECHIBATA(5)%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794962206713,
+		"requires": []
+	},
+	{
+		"md5": "0015a67099b914cd8e1b654c801b86ff",
+		"recordedAt": 1794961650000,
+		"durationSeconds": 256,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "1OSIRIS32",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"REU",
+			"LEISEN",
+			"LARD",
+			"ZECHIBATA"
+		],
+		"scores": [
+			18,
+			4,
+			20,
+			4
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.17 21h27m30s 1OSIRIS32 DM [REU(18) vs LEISEN(4) vs LARD(20) vs ZECHIBATA(4)].dmo",
+		"size": 116499,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/0015a67099b914cd8e1b654c801b86ff/proDuke(v0.4)%202026.11.17%2021h27m30s%201OSIRIS32%20DM%20%5BREU(18)%20vs%20LEISEN(4)%20vs%20LARD(20)%20vs%20ZECHIBATA(4)%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794962207767,
+		"requires": []
+	},
+	{
+		"md5": "b7dc2f8dc25f0e95859c4c7777b406cb",
+		"recordedAt": 1794961907000,
+		"durationSeconds": 264,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "1OSIRIS32",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"REU",
+			"LEISEN",
+			"LARD",
+			"ZECHIBATA"
+		],
+		"scores": [
+			10,
+			8,
+			20,
+			7
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.17 21h31m47s 1OSIRIS32 DM [REU(10) vs LEISEN(8) vs LARD(20) vs ZECHIBATA(7)].dmo",
+		"size": 119436,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/b7dc2f8dc25f0e95859c4c7777b406cb/proDuke(v0.4)%202026.11.17%2021h31m47s%201OSIRIS32%20DM%20%5BREU(10)%20vs%20LEISEN(8)%20vs%20LARD(20)%20vs%20ZECHIBATA(7)%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794962208883,
+		"requires": []
+	},
+	{
+		"md5": "e1859d8495a9641eb8e98219df90efef",
+		"recordedAt": 1794962176000,
+		"durationSeconds": 5,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "MANSION-FIXED",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"REU",
+			"LEISEN",
+			"LARD",
+			"ZECHIBATA"
+		],
+		"scores": [
+			0,
+			0,
+			0,
+			0
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.17 21h36m16s MANSION-FIXED DM [REU(0) vs LEISEN(0) vs LARD(0) vs ZECHIBATA(0)].dmo",
+		"size": 823,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/e1859d8495a9641eb8e98219df90efef/proDuke(v0.4)%202026.11.17%2021h36m16s%20MANSION-FIXED%20DM%20%5BREU(0)%20vs%20LEISEN(0)%20vs%20LARD(0)%20vs%20ZECHIBATA(0)%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794962210040,
+		"requires": []
+	},
+	{
+		"md5": "f9ba6d45212342e6d78efcd61f4b3139",
+		"recordedAt": 1794962184000,
+		"durationSeconds": 10,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "MANSION2",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"REU",
+			"LEISEN",
+			"LARD",
+			"ZECHIBATA"
+		],
+		"scores": [
+			0,
+			0,
+			0,
+			0
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.17 21h36m24s MANSION2 DM [REU(0) vs LEISEN(0) vs LARD(0) vs ZECHIBATA(0)].dmo",
+		"size": 1755,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/f9ba6d45212342e6d78efcd61f4b3139/proDuke(v0.4)%202026.11.17%2021h36m24s%20MANSION2%20DM%20%5BREU(0)%20vs%20LEISEN(0)%20vs%20LARD(0)%20vs%20ZECHIBATA(0)%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794962211615,
+		"requires": []
+	},
+	{
+		"md5": "e463a0b8992918af7a50f66fcdf41f66",
+		"recordedAt": 1794962248000,
+		"durationSeconds": 39,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "MANSION-FIXED",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"LARD",
+			"ZECHIBATA"
+		],
+		"scores": [
+			0,
+			0
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.17 21h37m28s MANSION-FIXED DM [LARD(0) vs ZECHIBATA(0)].dmo",
+		"size": 4406,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/e463a0b8992918af7a50f66fcdf41f66/proDuke(v0.4)%202026.11.17%2021h37m28s%20MANSION-FIXED%20DM%20%5BLARD(0)%20vs%20ZECHIBATA(0)%5D.dmo",
+		"uploader": "LARD",
+		"createdAt": 1794962296068,
+		"requires": []
+	},
+	{
+		"md5": "de0b7c509f57065ef42929ea5e1a8f74",
+		"recordedAt": 1794997324000,
+		"durationSeconds": 384,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "Hollywood Holocaust",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"RIKI-OH",
+			"GERA"
+		],
+		"scores": [
+			10,
+			-2
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.18 13h22m04s E1L1 DM [RIKI-OH(10) vs GERA(-2)].dmo",
+		"size": 85033,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/de0b7c509f57065ef42929ea5e1a8f74/proDuke(v0.4)%202026.11.18%2013h22m04s%20E1L1%20DM%20%5BRIKI-OH(10)%20vs%20GERA(-2)%5D.dmo",
+		"uploader": "gera",
+		"createdAt": 1794997713212,
+		"requires": []
+	},
+	{
+		"md5": "30c7de5e588ae0a90464c0073f722d83",
+		"recordedAt": 1794997766000,
+		"durationSeconds": 242,
+		"gameId": "duke3d",
+		"execId": "produke",
+		"map": "Red Light District",
+		"mode": "Dukematch (DM)",
+		"players": [
+			"GERA",
+			"RIKI-OH"
+		],
+		"scores": [
+			0,
+			7
+		],
+		"mods": null,
+		"flags": null,
+		"filename": "proDuke(v0.4) 2026.11.18 13h29m26s E1L2 DM [GERA(0) vs RIKI-OH(7)].dmo",
+		"size": 51844,
+		"format": "proDuke demo v151",
+		"formatId": "produke",
+		"formatVersion": 151,
+		"formatRecognized": true,
+		"url": "https://storage.nukemnet.com/game-res/dmo/duke3d/produke/30c7de5e588ae0a90464c0073f722d83/proDuke(v0.4)%202026.11.18%2013h29m26s%20E1L2%20DM%20%5BGERA(0)%20vs%20RIKI-OH(7)%5D.dmo",
+		"uploader": "gera",
+		"createdAt": 1794998032678,
+		"requires": []
+	}
+]
