@@ -1,7 +1,13 @@
 const fs = require("node:fs");
+const path = require("node:path");
 
 const checkpointPath = "checkpoint.txt";
 const nukemNetApiUrl = "https://nukemnet.com/api/demos";
+const demosDir = "demos";
+
+if (!fs.existsSync(demosDir)) {
+    fs.mkdirSync(demosDir);
+}
 
 function getCheckpoint() {
     if (fs.existsSync(checkpointPath)) {
@@ -13,40 +19,72 @@ function getCheckpoint() {
 
 async function getDemosSince(checkpoint) {
 
+    let demos = [];
+
     const url = new URL(nukemNetApiUrl);
+    const pageSize = 100;
 
-    url.searchParams.set("execId", "produke");
-    url.searchParams.set("since", String(checkpoint));
-    //url.searchParams.set("limit", String(pageSize));
+    let finished = false;
 
-    const response = await fetch(url);
+    while (!finished) {
 
-    if (!response.ok) {
-        throw new Error(`NukemNet API returned HTTP ${response.status}`);
+        url.searchParams.set("execId", "produke");
+        url.searchParams.set("since", String(checkpoint));
+        url.searchParams.set("limit", String(pageSize));
+
+        const response = await fetch(url);
+
+        if (!response.ok) {
+            throw new Error(`NukemNet API returned HTTP ${response.status}`);
+        }
+
+        const json = await response.json();
+
+        if (!json || !Array.isArray(json.items)) {
+            throw new Error("NukemNet API returned an invalid demos array");
+        }
+
+        checkpoint = getLatestCheckpoint(json.items);
+        demos = demos.concat(json.items);
+
+        if (json.items.length < pageSize) {
+            finished = true;
+        }
+
     }
 
-    const json = await response.json();
-
-    if (!json || !Array.isArray(json.items)) {
-        throw new Error("NukemNet API returned an invalid demos array");
-    }
-
-    return json.items;
+    return demos;
 
 }
 
 async function downloadDemos(demos) {
+
+    try {
+
+        for (const demo of demos) {
+            const response = await fetch(demo.url);
+            if (!response.ok) {
+                throw new Error(`Failed to download ${demo.filename}: HTTP ${response.status}`);
+            }
+            fs.writeFileSync(`${demosDir}/${demo.filename}`, Buffer.from(await response.arrayBuffer()));
+        }
+
+    } catch (e) {
+        console.error(e);
+        return false;
+    }
+
     return true;
+
 }
 
 function getLatestCheckpoint(demos) {
     return demos.reduce((latestCheckpoint, demo) => {
-        if (!latestCheckpoint) latestCheckpoint = 0;
         if (demo.createdAt > latestCheckpoint) {
             latestCheckpoint = demo.createdAt;
         }
         return latestCheckpoint;
-    }, null);
+    }, 0);
 }
 
 function updateCheckpoint(checkpoint) {
@@ -55,26 +93,25 @@ function updateCheckpoint(checkpoint) {
 
 (async () => {
 
-    console.log("getCheckpoint()");
+    process.stdout.write("getCheckpoint() // ");
     const checkpoint = getCheckpoint();
-    console.log("getCheckpoint()", checkpoint);
+    console.log(checkpoint);
 
-    console.log("getDemosSince()");
+    process.stdout.write("getDemosSince() // ");
     const demos = await getDemosSince(checkpoint);
-    console.log("getDemosSince()", demos.length);
-    
-    console.log("downloadDemos()");
-    const success = await downloadDemos(demos);
-    console.log("downloadDemos()", success);
+    console.log(demos.length);
 
-    if (!success) return;
+    process.stdout.write("downloadDemos() // ");
+    const successDownloading = await downloadDemos(demos);
+    console.log(successDownloading);
+    if (!successDownloading) return;
 
-    console.log("getLatestCheckpoint()");
+    process.stdout.write("getLatestCheckpoint() // ");
     const latestCheckpoint = getLatestCheckpoint(demos);
-    console.log("getLatestCheckpoint()", latestCheckpoint);
+    console.log(latestCheckpoint);
 
-    console.log("updateCheckpoint()");
+    process.stdout.write("updateCheckpoint() // ");
     updateCheckpoint(latestCheckpoint);
-    console.log("updateCheckpoint() // ok");
+    console.log("ok");
 
 })();

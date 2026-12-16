@@ -1,0 +1,115 @@
+name: Sync NukemNet Demos
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 9 * * *' # 06:00 AM BRT
+
+jobs:
+
+  sync-nukemnet-demos:
+
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+
+      - name: Check out worker repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Run Worker Script
+        run: node worker.js
+
+      - name: Prepare archive sparse-checkout paths
+        id: prepare-archive
+        run: |
+          node <<'NODE'
+          const fs = require("node:fs");
+          const crypto = require("node:crypto");
+
+          const files = fs.existsSync("demos")
+            ? fs.readdirSync("demos", { withFileTypes: true }).filter(file => file.isFile()).map(file => file.name)
+            : [];
+          if (files.some(file => /[\r\n]/.test(file))) {
+            throw new Error("Demo filenames cannot contain newlines");
+          }
+
+          const output = process.env.GITHUB_OUTPUT;
+          fs.appendFileSync(output, `has_demos=${files.length ? "true" : "false"}\n`);
+          if (files.length > 0) {
+            const patterns = files.map(file => `/demos/${file.replace(/[\\*?\[\]]/g, "\\$&")}`);
+            const delimiter = `SPARSE_${crypto.randomUUID()}`;
+            fs.appendFileSync(output, `patterns<<${delimiter}\n${patterns.join("\n")}\n${delimiter}\n`);
+          }
+          NODE
+
+      - name: Sparse check out matching archive demos
+        if: steps.prepare-archive.outputs.has_demos == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: produke3d/archive
+          ref: master
+          token: ${{ secrets.ARCHIVE_REPSOITORY_TOKEN }}
+          path: archive
+          persist-credentials: true
+          sparse-checkout-cone-mode: false
+          sparse-checkout: ${{ steps.prepare-archive.outputs.patterns }}
+
+      - name: Copy larger demos and push to archive
+        if: steps.prepare-archive.outputs.has_demos == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          changed=0
+
+          for source in demos/*; do
+            [[ -f "$source" ]] || continue
+            filename="${source##*/}"
+            destination="archive/demos/$filename"
+            source_size="$(stat -c '%s' -- "$source")"
+
+            if [[ -f "$destination" ]]; then
+              archive_size="$(stat -c '%s' -- "$destination")"
+              if (( archive_size >= source_size )); then
+                echo "Keeping larger or same-size archive demo: $filename"
+                continue
+              fi
+            fi
+
+            mkdir -p archive/demos
+            cp -- "$source" "$destination"
+            git -C archive add -- "demos/$filename"
+            changed=1
+            echo "Prepared $filename ($source_size bytes)"
+          done
+
+          if (( changed )); then
+            git -C archive config user.name "github-actions[bot]"
+            git -C archive config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git -C archive commit -m "Sync NukemNet demos"
+            git -C archive push origin HEAD:master
+          else
+            echo "No larger or new demos to push."
+          fi
+
+      - name: Push updated checkpoint
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- checkpoint.txt
+          if git diff --cached --quiet -- checkpoint.txt; then
+            echo "Checkpoint is unchanged."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update NukemNet demo checkpoint"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
