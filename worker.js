@@ -114,4 +114,6 @@ function updateCheckpoint(checkpoint) {
     updateCheckpoint(latestCheckpoint);
     console.log("ok");
 
+    // demo upload to archive repository is done at the workflow script at .github/workflows/sync-nukemnet-demos.yml
+
 })();
