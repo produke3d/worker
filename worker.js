@@ -101,18 +101,22 @@ function updateCheckpoint(checkpoint) {
     const demos = await getDemosSince(checkpoint);
     console.log(demos.length);
 
-    process.stdout.write("downloadDemos() // ");
-    const successDownloading = await downloadDemos(demos);
-    console.log(successDownloading);
-    if (!successDownloading) return;
+    if (demos.length > 0) {
 
-    process.stdout.write("getLatestCheckpoint() // ");
-    const latestCheckpoint = getLatestCheckpoint(demos);
-    console.log(latestCheckpoint);
+        process.stdout.write("downloadDemos() // ");
+        const successDownloading = await downloadDemos(demos);
+        console.log(successDownloading);
+        if (!successDownloading) return;
 
-    process.stdout.write("updateCheckpoint() // ");
-    updateCheckpoint(latestCheckpoint);
-    console.log("ok");
+        process.stdout.write("getLatestCheckpoint() // ");
+        const latestCheckpoint = getLatestCheckpoint(demos);
+        console.log(latestCheckpoint);
+
+        process.stdout.write("updateCheckpoint() // ");
+        updateCheckpoint(latestCheckpoint);
+        console.log("ok");
+
+    }
 
     // demo upload to archive repository is done at the workflow script at .github/workflows/sync-nukemnet-demos.yml
 
